@@ -1,0 +1,15 @@
+.safety { color: #FFD700; } /* Kuning */
+.detection { color: #007BFF; } /* Biru */
+
+.camera-section {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+}
+
+#overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none; /* Agar klik tetap tembus ke video */
+}
